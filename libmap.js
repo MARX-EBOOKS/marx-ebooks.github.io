@@ -600,8 +600,8 @@ window.LIBRARY_CONFIG = [
       { label: "Karl Dietz Verlag Berlin", path: "https://dietzberlin.de/" },
       { label: "Zeno.org", path: "http://www.zeno.org/" },
       {
-        label: "Read and Search Online - Lawrence Wishart",
-        path: "https://lwbooks.co.uk/marx-engels-collected-works/read-and-search-online"
+        label: "Marx &amp; Engels Collected Works Archives - Pluto Press",
+        path: "https://www.plutobooks.com/product-category/series/marx-engels-collected-works/"
       },
       { label: "Suhrkamp", path: "https://www.suhrkamp.de/" },
       { label: "Talpa-Verlag", path: "https://talpa.de/" },
